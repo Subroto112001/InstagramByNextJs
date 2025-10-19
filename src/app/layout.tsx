@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+
 // ✅ Metadata for SEO and head tags
 export const metadata: Metadata = {
   title: "Chat App",
@@ -15,10 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      {/* 
-        suppressHydrationWarning:
-        This tells React to ignore small mismatches (like attributes added by extensions)
-      */}
+
       <body>{children}</body>
     </html>
   );

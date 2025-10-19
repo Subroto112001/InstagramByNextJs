@@ -10,11 +10,10 @@ const page = () => {
   const [password, setPassword] = useState("");
   return (
     <div className="flex flex-col h-screen items-center justify-center  relative">
-      <div className="flex flex-col gap-[30px] justify-center items-center ">
-        <div>
-          <Image src={Logo} alt="Logo" />
-        </div>
-
+      <div className="absolute top-[12%]">
+        <Image src={Logo} alt="Logo" />
+      </div>
+      <div className="flex flex-col pt-[8%] gap-[30px] justify-center items-center">
         <div className="flex flex-col mt-5 gap-3.5 ">
           <div className="flex flex-col gap-[10px] ">
             <label htmlFor="email">Email</label>
@@ -61,9 +60,9 @@ const page = () => {
       </div>
       <div className="pt-[41px] pb-[60px]    flex justify-center ">
         <h3 className="font-normal text-sm text-[rgba(0,0,0,0.40)]">
-          Already have an account?{" "}
-          <Link href="/login" className="text-buttonColor">
-            Login
+         Don't' have an account?{" "}
+          <Link href="/signup" className="text-buttonColor">
+            Signup
           </Link>
         </h3>
       </div>
