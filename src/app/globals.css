@@ -3,11 +3,13 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --buttonColor: #3797EF;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-buttonColor:var(--buttonColor);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
