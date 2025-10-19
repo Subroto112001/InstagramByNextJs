@@ -7,7 +7,7 @@ import { FaInstagram } from "react-icons/fa";
 import { PiTelegramLogoLight } from "react-icons/pi";
 const Header = () => {
   return (
-    <div className="flex justify-between items-center mt-10">
+    <div className="flex justify-between items-center mt-10 border-b pb-[12px]  border-[rgba(0,0,0,0.10)]">
       <span className="text-[25px] cursor-pointer">
         <IoCameraOutline />
       </span>
